@@ -16,7 +16,7 @@ def main():
         elif command == "add":
             print(add_contact(args, contacts))
         elif command == "change":
-            print(change_contatc(args, contacts))
+            print(change_contact(args, contacts))
         elif command == "phone":
             print(check_phone(args, contacts))
         elif command == "all":
